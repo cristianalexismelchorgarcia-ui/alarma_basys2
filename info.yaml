@@ -1,4 +1,5 @@
-# Tiny Tapeout project information
+yaml_version: 6
+
 project:
   title:        "Alarma Residencial"
   author:       "Cristian Alexis"
@@ -40,4 +41,3 @@ pinout:
   uio[5]: ""
   uio[6]: ""
   uio[7]: ""
-
